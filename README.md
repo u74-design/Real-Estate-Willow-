@@ -1,61 +1,12 @@
-✨ Features
-Interactive Navbar with dropdown menus for Buy, Rent, Sell, Mortgage, and Manage Rentals.
+# React + Vite
 
-Dynamic User Welcome Message based on login.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-Search Functionality UI for property lookup.
+Currently, two official plugins are available:
 
-Home Recommendation Section with call-to-action buttons.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
 
-Responsive Layout designed with Tailwind CSS.
+## Expanding the ESLint configuration
 
-Routing between pages using React Router.
-
-Image-based Property Listings with modern card designs.
-
-Footer Section with links and social media icons.
-
-🛠️ Tech Stack
-Frontend: React.js, Tailwind CSS
-
-Routing: React Router DOM
-
-Icons: Font Awesome
-
-Notifications: React Toastify
-
-Styling: Utility-first Tailwind classes
-
-
-#Screenshots
-<img width="1920" height="1080" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/3b4634bb-f4bf-4980-bb90-754d3bf2db6a" />
-<img width="1920" height="1080" alt="Screenshot (35)" src="https://github.com/user-attachments/assets/782e274c-5f8c-402e-8bb4-461f9175eba0" />
-<img width="1920" height="1080" alt="Screenshot (32)" src="https://github.com/user-attachments/assets/af8b95c9-55ea-43c2-99ed-860a6a182775" />
-<img width="1920" height="1080" alt="Screenshot (30)" src="https://github.com/user-attachments/assets/1cb84328-6340-4bfe-bdb0-8105837105e7" />
-<img width="1920" height="1080" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/abc97465-dc6a-4a7b-86a1-bb8843c3ff8f" />
-<img width="1920" height="1080" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/75d6be4e-e669-4eb2-ad72-8f224678b788" />
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
